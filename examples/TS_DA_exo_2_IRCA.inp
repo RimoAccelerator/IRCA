@@ -1,0 +1,34 @@
+task_name TS_DA_exo_2_IRC
+dias true
+
+frag1 23-29
+charge1 0
+mult1 1
+e1 -630.067622235733
+
+frag2 rest
+charge2 0
+mult2 1
+e2 -784.794543256907
+
+output B 1 24
+output B 4 23
+output BO 1 24
+output BO 4 23
+output pop hirshfeld on frag1
+output pop hirshfeld on frag2
+output pop cm5 on frag1
+output pop cm5 on frag2
+
+orca_path /opt/orca6
+# 只有请求 cm5/adch/resp 时才需要：
+Multiwfn_path /home/rita/Multiwfn_2026.12.7_bin_Linux_noGUI/
+
+template
+%pal nprocs 16 end
+%maxcore 1000
+! m062x def2-sv(p) rijcosx def2/j def2/jk smd(dcm)
+*xyz {charge} {mult}
+{coord}
+*
+end template

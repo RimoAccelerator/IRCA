@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "irca"
+# PEP 440 packaging version; the displayed program version is "2026Dec".
+version = "2026.12"
+description = "IRC distortion/interaction analysis (DIAS) and population analysis for ORCA"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{ name = "IRCA" }]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Chemistry",
+]
+
+[project.scripts]
+irca = "irca.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/RimoAccelerator/IRCA"
+
+[tool.setuptools.packages.find]
+include = ["irca*"]
