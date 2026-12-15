@@ -224,6 +224,8 @@ end template
 
 > `frag2 rest` is resolved to all atoms not listed in earlier fragments. If the earlier fragments already cover every atom, `rest` is empty and IRCA reports an error. The reference energies `eN` must correspond to the respective `fragN`.
 
+A fully commented example input is available at [`examples/example.inp`](examples/example.inp).
+
 ### Workflow
 
 1. Parse and validate the input file, template, fragments, and output requests.
@@ -541,6 +543,8 @@ end template
 
 > `frag2 rest` 会被解析为所有未在前面片段中出现的原子。如果前面的片段已经覆盖全部
 > 原子，`rest` 为空，IRCA 会明确报错。参考能量 `eN` 必须与对应的 `fragN` 匹配。
+
+带完整注释的示例输入文件见 [`examples/example.inp`](examples/example.inp)。
 
 ### 工作流程
 

@@ -21,7 +21,7 @@ output pop cm5 on frag1
 output pop cm5 on frag2
 
 orca_path /opt/orca6
-# 只有请求 cm5/adch/resp 时才需要：
+# Mayer 键级以及 cm5/adch/resp 需要 Multiwfn：
 Multiwfn_path /home/rita/Multiwfn_2026.12.7_bin_Linux_noGUI/
 
 template
